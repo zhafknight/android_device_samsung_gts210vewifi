@@ -28,6 +28,10 @@ PRODUCT_COPY_FILES += \
 # Display
 SF_PRIMARY_DISPLAY_ORIENTATION := 270
 
+# Memory Optimizations
+PRODUCT_PACKAGES += \
+    RemovePackages
+
 # Grip Power
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/wifi/grippower.info:$(TARGET_COPY_OUT_VENDOR)/firmware/wlan/qca_cld/grippower.info
