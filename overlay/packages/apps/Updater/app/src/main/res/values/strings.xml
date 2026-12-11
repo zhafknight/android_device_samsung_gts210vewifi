@@ -18,7 +18,7 @@
 
     <string name="updater_server_url" translatable="false">https://zhafknight.github.io/ota/{device}/LOS24/{device}.json</string>
 
-    <string name="menu_changelog_url" translatable="false">https://lol.com</string>
+    <string name="menu_changelog_url" translatable="false">https://xdaforums.com/t/rom-unofficial-sm-t813-only-alpha-17-lineageos-24-0.4810949</string>
 
 </resources>
 
