@@ -1,17 +1,2 @@
-# Bluetooth
-ro.bluetooth.dun=false
-ro.bluetooth.sap=false
-ro.qualcomm.bluetooth.ftp=true
-ro.qualcomm.bluetooth.hfp=false
-ro.qualcomm.bluetooth.hsp=false
-ro.qualcomm.bluetooth.map=true
-ro.qualcomm.bluetooth.nap=false
-ro.qualcomm.bluetooth.opp=true
-ro.qualcomm.bluetooth.pbap=true
-
-# Display
-ro.surface_flinger.primary_display_orientation=ORIENTATION_270
+# Recovery touch rotation
 ro.minui.default_touch_rotation=ROTATION_RIGHT
-
-# Radio
-ro.radio.noril=yes

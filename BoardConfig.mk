@@ -30,6 +30,7 @@ TARGET_KERNEL_DTB := qcom/msm8976-samsung-gts210vewifi.dtb
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # inherit from the proprietary version
 -include vendor/samsung/gts210vewifi/BoardConfigVendor.mk
